@@ -4,6 +4,7 @@
   <p>A training-free inference framework that reduces cross-loop redundancy through token-sparse updates, sparse attention, and KV-residual quantization.</p>
 
   <p>
+    <img src="docs/static/media/iclr-2027.svg" height="20" alt="Accepted at ICLR 2027" />
     <a href="https://arxiv.org/abs/2609.29812"><img src="https://img.shields.io/badge/Paper-arXiv%3A2609.29812-B31B1B?logo=arxiv&amp;logoColor=white" alt="Paper on arXiv" /></a>
     <a href="https://superone77.github.io/FlashLoop/"><img src="https://img.shields.io/badge/Project-Page-5757A6" alt="Project page" /></a>
     <a href="https://pypi.org/project/flashloop/"><img src="https://img.shields.io/pypi/v/flashloop?label=PyPI&amp;color=3775A9" alt="PyPI package" /></a>

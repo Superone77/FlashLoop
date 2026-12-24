@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="24" viewBox="0 0 104 24" role="img" aria-labelledby="title">
+  <title id="title">Accepted at ICLR 2027</title>
+  <rect width="104" height="24" rx="5" fill="#51479c"/>
+  <path d="M10 12l3.5 3.5L20 8.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="60" y="16.5" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700">ICLR 2027</text>
+</svg>
